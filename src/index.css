@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+@theme {
+--color-gulf-blue-50: #eaf5ff;
+--color-gulf-blue-100: #cfe9ff;
+--color-gulf-blue-200: #aadbff;
+--color-gulf-blue-300: #6fc6ff;
+--color-gulf-blue-400: #2ca4ff;
+--color-gulf-blue-500: #0078ff;
+--color-gulf-blue-600: #004fff;
+--color-gulf-blue-700: #0035ff;
+--color-gulf-blue-800: #002ae0;
+--color-gulf-blue-900: #002baf;
+--color-gulf-blue-950: #02195f;
+}
